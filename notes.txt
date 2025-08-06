@@ -1,0 +1,21 @@
+# Neo-Node Quick Notes
+
+- Activate venv:
+  source venv/bin/activate
+
+- Run Flask:
+  python app.py
+
+- Run with ngrok tunnel:
+  ./run_dev.sh
+
+- Git push:
+  git add .
+  git commit -m "msg"
+  git push
+
+- Ngrok setup:
+  Download ngrok, chmod +x ngrok, ./ngrok authtoken <token>
+
+- Troubleshooting:
+  Check running Flask: ps aux | grep python
